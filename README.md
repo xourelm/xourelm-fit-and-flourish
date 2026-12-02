@@ -1,29 +1,31 @@
-# Welcome to your Lovable project
+# Xourelm Fitness
 
-This project was built with [Lovable](https://lovable.dev).
+A premium, mobile-first, dark fitness website built with React 19, TypeScript, TanStack Start (Vite), Tailwind CSS v4, Motion for React (Framer Motion), and Lucide icons.
 
-## Build with Lovable
-
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Run locally
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
 ```
 
-## Built with
+## Customize
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+- Change `--primary` and `--primary-foreground` in `src/styles.css` to change the accent. Tokens are OKLCH colors.
+- Edit `src/data/gym.ts` for the brand, programs, trainers, schedule, testimonials, and membership prices.
+- Section presentation lives in `src/sections/fitness-sections.tsx`; navigation, hero, and footer live in the index route.
+- Photography comes from Unsplash and is served through project asset pointers.
+
+## Interactive features
+
+Metric/imperial BMI calculation, seven-day class selection, program and coach detail dialogs, testimonial carousel, yearly membership pricing with 20% savings, accessible FAQ disclosures, validated join and newsletter forms, and developer-credit modal.
+
+## Preview limitations
+
+Join and newsletter forms validate locally; they do not send or store submissions. Selecting a class fills the join form but does not reserve a place. Connect a delivery service before collecting real requests. Prices, coaches, availability, testimonials, history, and membership figures are illustrative content for owner approval. Training images are not claimed to be genuine before/after transformations. The address and staffed hours remain unconfirmed. The Facebook link is the supplied developer link; other social destinations have not been provided.
+
+## Tests
+
+```sh
+bunx vitest run --maxWorkers=2
+```
